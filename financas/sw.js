@@ -1,6 +1,6 @@
 // Service worker do Finanças: deixa o app abrir rápido e instalável.
 // Nunca guarda dados do Supabase (saldos, lançamentos): eles sempre vêm da internet.
-const CACHE = 'financas-v1'
+const CACHE = 'financas-v3'
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icone.svg', './icone-192.png', './icone-512.png']
 
 self.addEventListener('install', (e) => {
